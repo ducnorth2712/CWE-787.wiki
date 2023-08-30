@@ -26,3 +26,7 @@ hàm đó, khi offset < 0, điều kiện buf->offset + len <= buf->maxlen khôn
 
 ![image](https://github.com/ducnorth2712/CWE-787/assets/112828799/87f469ba-889d-4449-8b01-9531a865254f)
 
+Việc bộ nhớ bị crash sẽ trả lại kết quả như dưới đây
+
+![image](https://github.com/ducnorth2712/CWE-787/assets/112828799/4cf9c6e1-c561-4eb0-a652-615721ca28b9)
+
