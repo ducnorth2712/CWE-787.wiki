@@ -14,7 +14,7 @@ CWE TOP 25 (2021). Lỗ hổng này đã được cấp ID CWE là CWE-787
 
 Đoạn code ở trên cho phép chúng lưu trữ 3 giá trị đã được xác định là vị trí thứ 0 -> 1 -> 2, như vậy là vị trí id_sequence[3] được coi là out of bounds.
 
-Trong mã C/C++ sau đây, một hàm tiện ích được sử dụng để cắt bớt khoảng trắng ở cuối chuỗi ký tự. Hàm sao chép chuỗi đầu vào thành chuỗi ký tự cục bộ và sử dụng câu lệnh while để xóa khoảng trắng ở cuối bằng cách di chuyển lùi qua chuỗi và ghi đè khoảng trắng bằng ký tự NUL.
+Trong đoạn code C/C++ sau đây, một hàm tiện ích được sử dụng để cắt bớt khoảng trắng ở cuối chuỗi ký tự. Hàm sao chép chuỗi đầu vào thành chuỗi ký tự cục bộ và sử dụng câu lệnh while để xóa khoảng trắng ở cuối bằng cách di chuyển lùi qua chuỗi và ghi đè khoảng trắng bằng ký tự NUL.
 
 ![image](https://github.com/ducnorth2712/CWE-787/assets/112828799/0f356c94-2aac-4565-9a9a-3c42bb26dc0f)
 
